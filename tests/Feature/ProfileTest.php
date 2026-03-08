@@ -7,11 +7,9 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 /**
- * TODO Revert name ProfileXest to ProfileTest.
- *
  * @coversNothing
  */
-class ProfileXest extends TestCase
+class ProfileTest extends TestCase
 {
     use RefreshDatabase;
 
